@@ -9,7 +9,7 @@ Names are worldbuilding's most visible surface and the first thing readers judge
 
 ## Preparation
 
-Read the book's `_bible.md` naming ledger and the naming rules in `references/worldbuilding.md`. For chapter/book titles also skim `references/openings-endings.md` (titles are promises too).
+Read the book's `_bible.md` naming ledger and the naming rules in the `writing-craft` skill's `references/worldbuilding.md`. For chapter/book titles also skim its `references/openings-endings.md` (titles are promises too).
 
 ## Character and place names
 

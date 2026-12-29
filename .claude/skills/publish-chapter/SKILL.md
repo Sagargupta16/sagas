@@ -5,7 +5,7 @@ description: Pre-publish gate and release for a chapter -- final checks, publish
 
 # Publish a chapter
 
-The deliberate act that makes a chapter public-official (it's technically visible in git before this, but `publishedOn` is the announcement). Everything here is a gate, run in order; any failure stops the publish and gets reported.
+The deliberate act that makes a chapter public-official (once on `main` it is already on the site; `publishedOn` puts it in the RSS feed, which is the announcement). Everything here is a gate, run in order; any failure stops the publish and gets reported.
 
 ## Gates
 
@@ -19,10 +19,10 @@ The deliberate act that makes a chapter public-official (it's technically visibl
 ## Release
 
 1. Set `publishedOn` to today (absolute date), confirm `order` is correct and unique.
-2. `pnpm build` -- must pass.
+2. `pnpm verify:content` and `pnpm build` -- both must pass.
 3. Verify the chapter page renders and `/rss.xml` now carries it (build output or preview).
 4. Update `_bible.md` with new facts (this is the point of no return for facts: published facts are canon).
-5. Commit with a message like `feat(<book-slug>): publish chapter NN`.
+5. Commit with a message like `feat(<book-slug>): publish chapter NN` and open the PR. The date reaches the site only after the merge to `main` and the Pages deploy, so check the chapter URL and `/sagas/rss.xml` then.
 
 ## After
 

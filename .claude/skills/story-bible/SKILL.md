@@ -5,7 +5,7 @@ description: Create or update a book's story bible (characters, places, magic, t
 
 # Story bible
 
-Maintain `src/content/books/<slug>/_bible.md` as the single source of truth for a book's facts (the `_` prefix keeps it out of content collections). A living bible prevents the continuity errors serials cannot rewrite away.
+Maintain `src/content/books/<slug>/_bible.md` as the single source of truth for a book's facts (at the book's root it is outside the content globs; inside `chapters/` it would be loaded). A living bible prevents the continuity errors serials cannot rewrite away.
 
 ## Structure of `_bible.md`
 

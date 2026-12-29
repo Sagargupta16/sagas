@@ -18,8 +18,7 @@ Scaffold `src/content/books/<slug>/` for a new book.
    - `title`, `shelf`, `status` (start at `ideation` unless prose already exists), `synopsis` (one or two sentences, Sagar's voice, no marketing), `universe` (fanfic only), `startedOn` (today, absolute date), `tags`.
    - Body: worldbuilding notes, outline, or premise -- whatever Sagar provided.
 4. Create the `chapters/` directory with the first chapter only if he gave chapter content; never invent prose.
-5. If any `placeholder`-tagged seed book sits on the same shelf, ask whether to remove it now that a real book exists.
-6. Verify: `pnpm build` passes and the book renders at `/books/<slug>`.
+5. Verify: `pnpm build` passes and the book renders at `/sagas/books/<slug>/`.
 
 ## Rules
 
