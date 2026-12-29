@@ -5,7 +5,7 @@ description: Turn a book idea into a structural outline with promises, arcs, and
 
 # Outline a book
 
-Produce a working outline for a book in `src/content/books/<slug>/`, stored in the book folder as `_outline.md` (the `_` prefix keeps it out of the content-collection globs).
+Produce a working outline for a book in `src/content/books/<slug>/`, stored in the book folder as `_outline.md` (the content globs match only `book.md` and `chapters/*.md`, so it stays off the site).
 
 ## Preparation
 
@@ -31,7 +31,7 @@ Read from the `writing-craft` skill library:
    - State which framework was chosen and why, one line.
 4. Write `_outline.md` with: premise paragraph, the four opening promises, act/arc breakdown with percentage targets, per-thread promise-progress-payoff table, and a first-arc chapter list (title + one-line goal + hook type per chapter, two hooks per chapter per the serial module).
 5. Mark every chapter's "signpost of progress" -- which tracked thread visibly advances (Sanderson: readers quit when nothing signposts progress).
-6. Verify `pnpm build` still passes (the `_` prefix must keep the file out of collections).
+6. Verify `pnpm build` still passes.
 
 ## Rules
 
