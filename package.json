@@ -30,8 +30,8 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
     "@astrojs/markdown-satteri": "^0.5.1",
-    "@fontsource-variable/eczar": "^5.3.0",
-    "@fontsource-variable/literata": "^5.3.0",
+    "@fontsource-variable/eczar": "^6.0.0",
+    "@fontsource-variable/literata": "^6.0.0",
     "@playwright/test": "^1.64.1",
     "prettier": "^3.9.10",
     "prettier-plugin-astro": "^1.0.0",
