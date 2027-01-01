@@ -66,7 +66,7 @@ Source: Fanlore wiki, 'Fanon' and 'Fanon Draco' entries (Organization for Transf
 
 The Harry Potter Lexicon's timeline work shows the discipline: dates are established by cross-referencing books, and revised when later canon lands ('I've been analyzing the timeline and I've made a few discoveries and revisions' after Half-Blood Prince contradicted earlier inferences); even official materials conflict (the Goblet of Fire film tombstone contradicts book dating). Actionable: before writing, build a dated event sheet for the span your story covers from a reference like the Lexicon; when canon sources conflict, pick one anchor (books over films is the fan norm), state that choice in your author's notes, and stay consistent with it across the serial.
 
-Source: Steve Vander Ark et al., The Harry Potter Lexicon timeline essays -- <https://www.hp-lexicon.org/timeline/>
+Source: Steve Vander Ark et al., The Harry Potter Lexicon timeline essays -- <https://www.hp-lexicon.org/events-and-timelines/>
 
 ## Reread the source before diverging: canon facts beat plot convenience
 
