@@ -56,13 +56,13 @@ Source: The Editor's Manual, "How to Punctuate Dialogue" -- <https://editorsmanu
 
 Turkey City Lexicon definition: "A pernicious form of info-dump through dialogue, in which characters tell each other things they already know, for the sake of getting the reader up-to-speed. This very common technique is also known as 'Rod and Don dialogue' (attr. Damon Knight) or 'maid and butler dialogue' (attr. Algis Budrys)." The lexicon's fix is "The Edges of Ideas": skip the mechanics (the center of the idea) and dramatize only its impact on characters' lives -- "we don't need info dump at all. We just need a clear picture of how people's lives have" changed. Test for any expository line: would the listener already know this? If yes, cut it or create a genuinely ignorant listener.
 
-Source: Turkey City Lexicon, ed. Lewis Shiner, 2nd ed. Bruce Sterling (SFWA) -- <https://www.sfwa.org/2009/06/18/turkey-city-lexicon-a-primer-for-sf-workshops/>
+Source: Turkey City Lexicon, ed. Lewis Shiner, 2nd ed. Bruce Sterling (SFWA) -- <https://web.archive.org/web/20261109101335/https://sfwa.org/2009/06/18/turkey-city-lexicon-a-primer-for-sf-workshops/>
 
 ## Avoid Brenda Starr dialogue: anchor talk in the scene
 
 Turkey City Lexicon: "Long sections of talk with no physical background or description of the characters. Such dialogue, detached from the story's setting, tends to echo hollowly, as if suspended in mid-air. Named for the American comic-strip in which dialogue balloons were often seen emerging from the Manhattan skyline." Rule of thumb for serialized chapters read on phones: in any dialogue run longer than roughly half a screen, re-ground the reader with one concrete beat of setting or body language.
 
-Source: Turkey City Lexicon, ed. Lewis Shiner, 2nd ed. Bruce Sterling (SFWA) -- <https://www.sfwa.org/2009/06/18/turkey-city-lexicon-a-primer-for-sf-workshops/>
+Source: Turkey City Lexicon, ed. Lewis Shiner, 2nd ed. Bruce Sterling (SFWA) -- <https://web.archive.org/web/20261109101335/https://sfwa.org/2009/06/18/turkey-city-lexicon-a-primer-for-sf-workshops/>
 
 ## Ration exclamation points in dialogue
 

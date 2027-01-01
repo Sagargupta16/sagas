@@ -60,7 +60,7 @@ Source: Patrick Rothfuss, Writing Excuses episode 32, 'Talking Exposition with P
 
 The Turkey City Lexicon (SF workshop shorthand, compiled by Lewis Shiner, 2nd ed. Bruce Sterling) defines the exposition failure family: 'As You Know Bob' (characters telling each other what they already know), 'Info-dump' (large undigested expository blocks), 'I've Suffered for My Art' (inflicting accurate-but-irrelevant research on readers, per Algis Budrys), 'Frontloading' (dense exposition concentrated at the opening), and 'Nowhere Nowhen Story' (the opposite defect: so little backstory the story floats in a vacuum). Crucially it also names the good variants: 'kuttnering' (brief, skillfully-handled info-dumps, after Henry Kuttner) and 'heinleining' (information woven invisibly into the narrative), so an assistant can prescribe, not just prohibit.
 
-Source: Turkey City Lexicon, ed. Lewis Shiner and Bruce Sterling, published by SFWA -- <https://sfwa.org/2009/06/18/turkey-city-lexicon-a-primer-for-sf-workshops/>
+Source: Turkey City Lexicon, ed. Lewis Shiner and Bruce Sterling, published by SFWA -- <https://web.archive.org/web/20261109101335/https://sfwa.org/2009/06/18/turkey-city-lexicon-a-primer-for-sf-workshops/>
 
 ## Choose the delivery channel deliberately: the four modes of exposition
 

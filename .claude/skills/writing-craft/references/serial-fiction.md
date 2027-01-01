@@ -36,13 +36,13 @@ Source: Derin Edala, web serial advice post, derinwrites on Tumblr -- <https://w
 
 Web-novel structure guides formalize this: 'Every episode needs at least two hooks. The opening hook prevents drop-off within the first paragraph.' Ending hooks should rotate between types (unexpected character reveal, identity disclosure, crisis peak, loaded final line, forced choice) because 'alternating between identity reveals, crisis peaks, and loaded final lines prevents readers from predicting the pattern.' Pair this with an emotional-pacing wave: one designated peak every 5-7 chapters, followed within 1-2 chapters by a quieter character scene that plants the next escalation's seed.
 
-Source: Seosa (web-novel craft blog), 'How to Outline a Web Novel: Arc Structure and Hook Placement Guide' -- <https://seosa.ink/en/blog/web-novel-outline-arc-structure-hook>
+Source: Seosa (web-novel craft blog), 'How to Outline a Web Novel: Arc Structure and Hook Placement Guide'
 
 ## Launch protocol: stockpile 8-10 chapters, drop 3 on day one, post daily for the first two weeks
 
 Royal Road launch wisdom: write 8-10 chapters before publishing anything, release ~3 at launch so new readers can binge into investment, hold 5-7 in reserve, and post daily for the first 14 days while the platform's algorithms favor velocity; after that, drop to a sustainable 4-5/week. The guide claims daily posting in the first 14 days correlates with ~60% higher day-30 follower retention, and that chapters under 1,500 words draw complaints while 2,000-4,000 words is the sweet spot. r/royalroad community threads independently echo the 5-chapter minimum launch buffer.
 
-Source: Seosa, 'Royal Road Launch Strategy: Building Your First 1,000 Followers in 30 Days'; corroborated by r/royalroad advice threads surfaced in search -- <https://seosa.ink/en/blog/royal-road-launch-strategy-first-1000-followers>
+Source: Seosa, 'Royal Road Launch Strategy: Building Your First 1,000 Followers in 30 Days'; corroborated by r/royalroad advice threads surfaced in search
 
 ## Keep a queryable story bible from chapter one; past chapter 30 without one is the danger zone
 

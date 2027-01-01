@@ -27,7 +27,7 @@ jobs:
       # pnpm/action-setup reads the version from package.json's packageManager,
       # which Renovate keeps current. A pinned input here drifted from it and
       # failed the build with "Multiple versions of pnpm specified".
-      - uses: withastro/action@v6
+      - uses: withastro/action@a8b97df764791eb61fbf3338ef713b0e61ae05c5 # v6.1.4
 
   deploy:
     needs: build
